@@ -57,7 +57,7 @@ packages:
 - name: kayac/ecspresso@v3.0.0
 - name: stern/stern@v1.35.0
 - name: Songmu/gitsemvers@v0.1.0
-- name: crate-ci/typos@v1.52.2
+- name: crate-ci/typos@v1.53.0
 - name: kyoshidajp/ghkw@v0.2.1
 - name: fullstorydev/grpcui@v1.5.4
 - name: fastly/cli@v17.2.0
