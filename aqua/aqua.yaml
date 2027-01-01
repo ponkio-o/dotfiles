@@ -97,7 +97,7 @@ packages:
 - name: fukubaka0825/tffmtmd@v0.0.9
 - name: kubernetes-sigs/kustomize@kustomize/v5.8.3
 - name: argoproj/argo-cd@v3.6.7
-- name: homeport/dyff@v1.13.1
+- name: homeport/dyff@v1.14.0
 - name: suzuki-shunsuke/ghalint@v1.6.0
 - name: ynqa/jnv@v0.7.1
 - name: wagoodman/dive@v0.13.1
